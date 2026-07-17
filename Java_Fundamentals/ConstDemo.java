@@ -1,4 +1,4 @@
-package Java_Fundatmentals;
+package Java_Fundamentals;
 class Sample {
     private int id;
     Sample() {

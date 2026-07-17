@@ -1,4 +1,4 @@
-package Java_Fundatmentals;
+package Java_Fundamentals;
 class Bird {
     void fly() {
         System.out.println("Bird is flying");
