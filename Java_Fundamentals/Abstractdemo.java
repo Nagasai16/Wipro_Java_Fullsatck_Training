@@ -23,6 +23,9 @@ public class Abstractdemo {
         Animal a = new Animal.Dog();
         a.Sound();
         a.eating();
+        Animal.Dog d1 = new Animal.Dog();
+        d1.Running();
+         // This line will cause a compilation error because the method 'running' is not defined in the Animal class.
     }
     
 }
